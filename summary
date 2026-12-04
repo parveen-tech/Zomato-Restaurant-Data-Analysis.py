@@ -1,0 +1,19 @@
+### Project Summary: Zomato Restaurant Analysis
+
+This project performs Exploratory Data Analysis (EDA) on the Zomato restaurant dataset using Python, Pandas, and Matplotlib.
+
+The main objective is to understand restaurant trends and customer ratings through data cleaning, data manipulation, statistical analysis, and visualization.
+
+**Key activities performed:**
+- Loaded and explored the Zomato dataset.
+- Identified and handled missing values and duplicate records.
+- Cleaned restaurant rating and approximate cost columns.
+- Analyzed online and offline ordering trends.
+- Identified the most common restaurant types and locations.
+- Compared average ratings across locations and restaurant types.
+- Analyzed average restaurant costs.
+- Created bar charts to visualize online and offline restaurant distribution.
+
+**Tools & Technologies:** Python, Pandas, Matplotlib, Jupyter Notebook.
+
+**Outcome:** Gained insights into restaurant ratings, customer ordering preferences, popular locations, restaurant categories, and pricing patterns.
